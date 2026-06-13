@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    padding: 40px 10%;
+    background-color: #11141a;
+    color: #e2e8f0;
+}
+
+h2 {
+    margin: 40px 0 5px 0;
+    color: #f1f5f9;
+}
+p {
+    color: #94a3b8;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+/* ==========================================
+   1. FLEX WRAP CODE
+   ========================================== */
+.wrap-container {
+    display: flex;
+    flex-wrap: wrap; /* Crucial: Allows items to break to a new row */
+    gap: 12px;
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.tag {
+    background-color: #3b82f6;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* ==========================================
+   2. HORIZONTAL ROW SCROLL CODE
+   ========================================== */
+.row-scroll-container {
+    display: flex; /* Keeps items in a continuous line */
+    flex-wrap: nowrap; /* Forces them to stay in ONE row */
+    overflow-x: auto;  /* Adds horizontal scrollbar when content overflows */
+    gap: 20px;
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    scrollbar-width: none;
+}
+
+.movie-card {
+    /* flex-shrink: 0 prevents the browser from squeezing the cards down */
+    flex-shrink: 0; 
+    width: 160px;
+    height: 220px;
+    background-color: #ef4444;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* ==========================================
+   3. VERTICAL COLUMN SCROLL CODE
+   ========================================== */
+.column-scroll-container {
+    display: flex;
+    flex-direction: column; /* Stacks children vertically */
+    height: 200px;         /* Explicit height limit is REQUIRED for vertical scroll */
+    overflow-y: auto;      /* Adds vertical scrollbar when items exceed height */
+    gap: 15px;
+    background-color: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+
+.chat-bubble {
+    padding: 12px;
+    border-radius: 8px;
+    max-width: 75%;
+    font-size: 0.9rem;
+}
+.user {
+    background-color: #475569;
+    align-self: flex-start; /* Aligns bubble to the left */
+}
+.bot {
+    background-color: #10b981;
+    align-self: flex-end; /* Aligns bubble to the right */
+}

@@ -1,0 +1,17 @@
+.listitems{
+    display: flex;
+    align-items: center;
+    
+    list-style: none;
+    background-color: rgb(71, 22, 22);
+    color: white;
+    font-weight: bold;
+    font-size: 1.5rem;
+    padding: 1.5rem;
+    flex-wrap: wrap;
+}
+.listitem a{
+    color: white;
+    text-decoration: none;
+    margin-right: 50px;
+}

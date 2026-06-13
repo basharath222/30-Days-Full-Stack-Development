@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    img{
+        border: 1px solid red;
+        width: 250px;
+        height: 250px;
+    }
+</style>
+<body>
+    <div class="maindiv">
+        <img src="white.png" alt="" id="image">
+        <button onclick="black()">Black</button>
+        <button onclick="white()">White</button>
+    </div>
+    <script>
+        image = document.getElementById("image")
+        black=()=>{
+            image.setAttribute('src',"black.png")
+        }
+        white=()=>{
+            image.setAttribute('src',"white.png")
+        }
+    </script>
+</body>
+</html>

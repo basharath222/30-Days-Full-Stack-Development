@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">Hello This is a paragraph</p>
+    <button id="btn" onclick="txt()">click me</button>
+    <button id="del" onclick="dlt()">Delete</button>
+    <div id="msg"></div>
+    <script>
+        let msg = document.getElementById("msg")
+        txt = () =>{
+            
+            let newElement = document.createElement("h1")
+            newElement.setAttribute("id","ele")
+            newElement.innerText = "Hello How are You"
+            msg.appendChild(newElement)
+
+        }
+        dlt = () =>{
+            let elem = document.getElementById("ele")
+            msg.removeChild(elem)
+        }
+        
+
+    </script>
+</body>
+</html>

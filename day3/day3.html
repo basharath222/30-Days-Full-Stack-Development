@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="head">
+        <h1>Sign Up Form</h1>
+    </div>
+    <form action="">
+        <div class="name">
+            <label for="name">Name</label>
+            <br>
+            <input type="text" id="name" placeholder="Enter Your Name">
+        </div>
+        <br>
+        <div class="email">
+            <label for="email">Email</label>
+            <br>
+            <input type="email" id="email" placeholder="example@gmail.com">
+        </div>
+        <br>
+        <div class="password">
+            <label for="password">Password</label>
+            <br>
+            <input type="password" id="password" placeholder="Create Password">
+        </div>
+        <br>
+        <div class="cpass">
+            <label for="cpass">Confirm Password</label>
+            <br>
+            <input type="password" id="cpass" placeholder="Confirm Password">
+        </div>
+        <br>
+        <div class="phone">
+            <label for="phone">Phone Number</label>
+            <br>
+            <input type="tel" id="phone" placeholder="Enter Your Mobile Number">
+            <br>
+        </div>
+        <div class="age">
+            <label for="age">Age</label>
+            <br>
+            <input type="number" id="age" placeholder="Enter Your Age">
+        </div>
+        <br>
+        <div class="std">
+            <label for="std" >Class</label>
+            <br>
+            <input type="text" name="" id="std" list="std-list">
+            <datalist id="std-list">
+                <option value="10th">10th</option>
+                <option value="12th">12th</option>
+                <option value="UG">UG</option>
+                <option value="PG">PG</option>
+            </datalist>
+        </div>
+        <br>
+        <div class="subject">
+            <label for="sub">Subject</label>
+            <br>
+            <select name="" id="sub">
+                <option value="">Choose a Subject</option>
+                <option value="English">English</option>
+                <option value="Maths">Maths</option>
+                <option value="Science">Science</option>
+                <option value="Social">Social</option>
+            </select>
+        </div>
+        <br>
+        <div class="file">
+            <label for="file">Upload Your Photo</label>
+            <br>
+            <input type="file" id="file">
+        </div>
+        <br>
+        <div class="address">
+            <label for="address">Address</label>
+            <br>
+            <textarea name="" id="address" cols="30" rows="4"></textarea>
+        </div>
+        <br>
+        <div class="submit">
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</body>
+</html>

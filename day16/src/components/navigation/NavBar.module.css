@@ -1,0 +1,16 @@
+.listItems{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    list-style: none;
+    background-color: darkgreen;
+    justify-content:flex-end;
+}
+.listItem{
+    text-decoration: none;
+    color: white;
+    margin-right: 40px;
+    padding: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}

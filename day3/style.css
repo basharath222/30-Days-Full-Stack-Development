@@ -1,0 +1,34 @@
+body{
+    text-align: center;
+}
+h1{
+    height: 7vh;
+    background-color: darksalmon;
+}
+form{
+    background-color: rgb(237, 198, 185);
+}
+label{
+    margin:0px 10px;
+    font-weight: bold;
+}
+.file input{
+    background-color: salmon;
+}
+input,select, textarea{
+    margin: 10px;
+    height: 4vh;
+    padding-left: 10px;
+    width: 35vw;
+    border: 1px solid salmon;
+    border-radius: 10px;
+    
+}
+button{
+    height: 4vh;
+    width: 20vw;
+    background-color: salmon;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 50px;
+}

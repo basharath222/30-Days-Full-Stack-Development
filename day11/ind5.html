@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p class="para">hello My name is Basharath</p>
+    <button onclick="red()">RED</button>
+    <p class="para">I am from Madurai</p>
+    <button onclick="blue()">BLUE</button>
+    <p class="para">Currently I am preparing for Job</p>
+    <button onclick="green()">GREEN</button>
+
+    <script>
+        let par = document.querySelectorAll(".para")
+        red=()=>{
+            par[0].style = "background-color: red"
+        }
+        blue = () =>{
+            par[1].style = "background-color:blue"
+        }
+        green = () =>{
+            par[2].style = "background-color: green"
+        }
+        
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+.cardsBox {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; 
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px;
+    
+    scrollbar-width: none;  /* Firefox */
+}
+
+

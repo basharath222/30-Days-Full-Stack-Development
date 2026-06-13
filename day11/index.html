@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="maindiv">
+        <div class="mainbox">
+            <div class="circle">
+                
+            </div>
+            <div class="switchbtn">
+                <button class="turnon" onclick="turnon()">Turn On</button>
+                <button class="turnoff" onclick="turnoff()">Turn Off</button>
+            </div>
+            
+        </div>
+    </div>
+    <script>
+        bulb = document.getElementsByClassName("circle")[0]
+        turnon=()=>{
+            bulb.style = "background-color:yellow"
+        }
+        turnoff=()=>{
+            bulb.style = "background-color:black"
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">Hey My name is Basharath</p>
+    <button id="upper" onclick="toupper()">Upper</button>
+    <button id="lower" onclick="tolower()">Lower</button>
+    <button onclick="reset()">Reset</button>
+
+    <script>
+        let para = document.getElementById("para");
+        toupper=()=>{
+            para.innerText = para.innerText.toUpperCase()
+        }
+        tolower=()=>{
+            para.innerText = para.innerText.toLowerCase()
+        }
+        reset=()=>{
+            para.innerText="Hey My name is Basharath"
+        }
+    </script>
+</body>
+</html>

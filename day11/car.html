@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .maindiv{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .box{
+            width: 200px;
+            height: 150px;
+            background-color: red;
+        }
+        .wheels{
+            display: flex;
+            
+            align-items: center;
+            justify-content: space-between;
+        }
+        #wheel1, #wheel2{
+            width: 50px;
+            height: 50px;
+            background-color: yellow;
+            border: 1px solid black;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 3rem;
+            
+        }
+        .btns{
+            width: 300px;
+            height: 100px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        #btn1{
+            padding: 10px;
+            background-color: rgb(119, 221, 119);
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #btn2{
+            padding: 10px;
+            background-color: rgb(228, 106, 106);
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        @keyframes spin{
+            from{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="maindiv">
+        <div class="maincar">
+            <div class="box">
+
+            </div>
+            <div class="wheels">
+                <div id="wheel1">I</div>
+                <div id="wheel2">I</div>
+            </div>
+        </div>
+        <div class="btns">
+            <button id="btn1" onclick="starting()" >Start</button>
+            <button id="btn2" onclick="stoping()">Stop</button>
+        </div>
+        
+    </div>
+
+    <script>
+        let w1 = document.getElementById("wheel1")
+        let w2 = document.getElementById("wheel2")
+
+        starting=()=>{
+            w1.style.animation = "spin 1s linear infinite"
+            w2.style.animation = "spin 1s linear infinite"
+        }
+        stoping=()=>{
+            w1.style.animation = "none"
+            w2.style.animation = "none"
+
+        }
+    </script>
+</body>
+</html>

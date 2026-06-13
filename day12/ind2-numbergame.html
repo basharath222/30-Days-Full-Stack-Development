@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+</head>
+<body>
+    <h1>Welcome To Number Guessing Game</h1>
+    <P>Write a Number Between 1 to 100</P>
+    <input type="number" id="num" placeholder="Enter a Number (1-100)">
+    <button id="guess">Guess</button>
+    <h2 id="resultmsg"></h2>
+    <h3 id="attempts"></h3>
+
+
+    <script>
+        const min = 1, max = 100;
+        let compValue = Math.floor(Math.random() * (max - min + 1)) + min;
+        let attempts = 0;
+
+        let guess = document.getElementById('guess')
+        guess.addEventListener('click',function(){
+            atempt++;
+            let resmsg = "";
+            let userguess = parseInt(document.getElementById('num').value)
+            let attemptmsg = `Current Attempts: ${atempt}`
+
+            if(userguess > 100 || userguess <0 || isNaN(userguess)){
+                resmsg = "Please enter a number Between 1-100"
+            }
+            else if(userguess < compValue){
+                resmsg = "Too Low! Try again"
+            }
+            else if(userguess > compValue){
+                resmsg = "Too high! Try again"
+            }
+            else{
+                resmsg = `Congratulations! You Have Correctly Identified the Number ${compValue} with ${atempt} Attempts`
+            }
+
+            let result = document.getElementById('resultmsg')
+            let atmptmsg = document.getElementById('attempts')
+
+            result.textContent = resmsg
+            atmptmsg.textContent = attemptmsg
+            
+        })
+    </script>
+</body>
+</html>
