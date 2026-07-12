@@ -1,0 +1,51 @@
+.home{
+    background: linear-gradient(135deg, #1f0b0b 0%, #5d1212 100%);
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 2rem 1.5rem 3rem;
+}
+.search-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    max-width: 720px;
+    margin: 0 auto 2rem;
+    padding: 0.8rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-top: 5rem;
+}
+.search-input{
+    flex: 1;
+    padding: 0.85rem 1rem;
+    border-radius: 999px;
+    border: none;
+    outline: none;
+    background: rgba(255, 255, 255, 0.95);
+    color: #3f1010;
+}
+.search-submit{
+    padding: 0.8rem 1.1rem;
+    border-radius: 999px;
+    border: none;
+    outline: none;
+    background: linear-gradient(135deg, #ff6b6b, #c62828);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.movie-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}

@@ -1,0 +1,349 @@
+.page {
+  min-height: 100vh;
+  background: #12100e;
+  color: #faf7f2;
+  overflow-x: hidden;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 1.5rem 4rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(18, 16, 14, 0.88) 0%, rgba(18, 16, 14, 0.55) 50%, rgba(18, 16, 14, 0.92) 100%),
+    radial-gradient(ellipse at 20% 80%, rgba(196, 30, 58, 0.25) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(212, 165, 116, 0.2) 0%, transparent 45%),
+    url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80") center / cover no-repeat;
+  animation: heroZoom 20s ease-in-out infinite alternate;
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.06);
+  }
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+  animation: fadeUp 0.9s ease-out;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4a574;
+  border: 1px solid rgba(212, 165, 116, 0.4);
+  border-radius: 999px;
+  background: rgba(212, 165, 116, 0.08);
+}
+
+.heroTitle {
+  margin: 0 0 1rem;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  color: #faf7f2;
+}
+
+.heroTitle span {
+  color: #d4a574;
+}
+
+.heroText {
+  margin: 0 auto 2rem;
+  max-width: 540px;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: rgba(250, 247, 242, 0.78);
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btnPrimary,
+.btnSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.75rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.btnPrimary {
+  color: #12100e;
+  background: linear-gradient(135deg, #d4a574, #c9956a);
+  box-shadow: 0 4px 24px rgba(212, 165, 116, 0.35);
+}
+
+.btnPrimary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(212, 165, 116, 0.45);
+}
+
+.btnSecondary {
+  color: #faf7f2;
+  background: transparent;
+  border: 1px solid rgba(250, 247, 242, 0.35);
+}
+
+.btnSecondary:hover {
+  background: rgba(250, 247, 242, 0.08);
+  transform: translateY(-2px);
+}
+
+.section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.sectionLabel {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4a574;
+}
+
+.sectionTitle {
+  margin: 0 0 0.75rem;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 600;
+  color: #faf7f2;
+}
+
+.sectionDesc {
+  margin: 0 auto;
+  max-width: 520px;
+  color: rgba(250, 247, 242, 0.65);
+  line-height: 1.6;
+}
+
+.featured {
+  background: linear-gradient(180deg, #12100e 0%, #1a1714 100%);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.75rem;
+}
+
+.card {
+  background: rgba(250, 247, 242, 0.04);
+  border: 1px solid rgba(212, 165, 116, 0.15);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(212, 165, 116, 0.35);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.35);
+}
+
+.cardImage {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .cardImage {
+  transform: scale(1.05);
+}
+
+.cardImageWrap {
+  overflow: hidden;
+}
+
+.cardBody {
+  padding: 1.5rem;
+}
+
+.cardTag {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #c41e3a;
+}
+
+.cardTitle {
+  margin: 0 0 0.5rem;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 1.25rem;
+  color: #faf7f2;
+}
+
+.cardText {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: rgba(250, 247, 242, 0.6);
+}
+
+.cardPrice {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #d4a574;
+}
+
+.experience {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 5rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.experienceImage {
+  height: 420px;
+  border-radius: 20px;
+  background:
+    linear-gradient(135deg, rgba(18, 16, 14, 0.3), rgba(18, 16, 14, 0.1)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80") center / cover no-repeat;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.4);
+}
+
+.experienceContent h2 {
+  margin: 0 0 1rem;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  color: #faf7f2;
+}
+
+.experienceContent p {
+  margin: 0 0 1.25rem;
+  line-height: 1.7;
+  color: rgba(250, 247, 242, 0.7);
+}
+
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: left;
+}
+
+.statValue {
+  display: block;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #d4a574;
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  color: rgba(250, 247, 242, 0.55);
+}
+
+.cta {
+  text-align: center;
+  padding: 5rem 1.5rem;
+  background: linear-gradient(135deg, rgba(196, 30, 58, 0.15) 0%, rgba(212, 165, 116, 0.1) 100%);
+  border-top: 1px solid rgba(212, 165, 116, 0.15);
+  border-bottom: 1px solid rgba(212, 165, 116, 0.15);
+}
+
+.cta h2 {
+  margin: 0 0 0.75rem;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  color: #faf7f2;
+}
+
+.cta p {
+  margin: 0 auto 2rem;
+  max-width: 480px;
+  color: rgba(250, 247, 242, 0.7);
+  line-height: 1.6;
+}
+
+.footer {
+  padding: 2rem 1.5rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: rgba(250, 247, 242, 0.45);
+  border-top: 1px solid rgba(212, 165, 116, 0.1);
+}
+
+@media (max-width: 768px) {
+  .experience {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .experienceImage {
+    height: 280px;
+  }
+
+  .stats {
+    justify-content: center;
+  }
+
+  .stat {
+    text-align: center;
+  }
+}
